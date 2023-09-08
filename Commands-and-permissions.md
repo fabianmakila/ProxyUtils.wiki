@@ -5,8 +5,6 @@ Command / Usage | Description | Permission
 `/proxyutils reload` | Reload the plugin. | `proxyutils.command.proxyutils`
 
 ## Send
-Base permission: `proxyutils.command.send`
-
 Command / Usage | Description | Permission
 --- | --- | ---
 `/send player <player> <destination>` | Send a player to a server. | `proxyutils.command.send.player`
