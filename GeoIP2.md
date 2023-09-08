@@ -1,1 +1,0 @@
-ProxyUtils can restrict player logins to specific countries. Currently GeoIP2 and Geolite are supported.
