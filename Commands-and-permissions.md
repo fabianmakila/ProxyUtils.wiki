@@ -21,9 +21,5 @@ Command / Usage | Description | Permission
 
 For a player to show up in stafflist they must have the permission `proxyutils.command.staff.list`.
 
-# Permissions
-Permission | Description
---- | ---
-proxyutils.geoip2.bypass | Bypasses the GeoIP2 restrictions.
 
 
