@@ -17,7 +17,7 @@ Command / Usage | Description | Permission
 --- | --- | ---
 `/staff` | Lists all online staff members. | `proxyutils.command.staff`
 
-For a player to show up in stafflist they must have the permission `proxyutils.command.staff.list`.
+For a player to show up in stafflist they must have the permission `proxyutils.staff`.
 
 
 
